@@ -1,0 +1,4 @@
+Modelo,Umbral,F1-Score,AUC-ROC,Recall,Precision,Accuracy
+Regresión Logística,0.5,0.7335,0.9338,0.82,0.6634,0.851
+Random Forest,0.46,0.7553,0.9373,0.784,0.7286,0.873
+XGBoost,0.46,0.754,0.9372,0.84,0.684,0.863
